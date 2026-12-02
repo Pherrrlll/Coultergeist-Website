@@ -193,6 +193,19 @@ h3 {
   flex-shrink: 0;
 }
 
+.button .store-icon {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.button.steam .store-icon {
+  width: 26px;
+  height: 26px;
+  margin: -2px 0;
+}
+
 /* Sections */
 .section {
   padding: 72px 0;
